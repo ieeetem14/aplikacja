@@ -3,7 +3,6 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Rectangle, Polygon, Ellipse
 import random
 
-
 st.set_page_config(page_title="Świąteczna Kartka", page_icon="🎄", layout="centered")
 
 st.title("Interaktywna Kartka Świąteczna z Mikołajem")
@@ -154,7 +153,7 @@ czapka = Polygon(punkty_czapki, color=kolor_czapki)
 ax.add_patch(czapka)
 
 # Białe wykończenie czapki i pompon
-ysuj_prostokat(3.7, 7.2, 2.6, 0.4, bialy)
+rysuj_prostokat(3.7, 7.2, 2.6, 0.4, bialy)
 rysuj_kolo(pompon_x, pompon_y, 0.3, bialy)
 
 # Guziki
